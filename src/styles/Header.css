@@ -1,0 +1,24 @@
+.header-logo {
+  width: 50px;   /* Adjust width as needed */
+  height: auto;
+  padding: 0 1rem 0 1rem;   /* Maintains aspect ratio */
+}
+
+.header-container {
+  width: 100vw;           /* Full viewport width */
+  box-sizing: border-box; /* Include padding in width */
+  background: #2d3e50;
+  color: #fff;
+  padding: 0.5rem 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.header-text {
+  font-size: 2rem;
+  font-weight: 500;
+  margin-left: 8px;
+}
+
